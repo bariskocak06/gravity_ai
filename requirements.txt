@@ -1,0 +1,12 @@
+fastapi>=0.115
+uvicorn[standard]>=0.32
+pydantic>=2.9
+pydantic-settings>=2.6
+torch>=2.4.0
+diffusers>=0.32.0
+transformers>=4.45.0
+accelerate>=1.0.0
+sentencepiece>=0.2.0
+protobuf>=4.25.0
+huggingface-hub>=0.26.0
+Pillow>=10.4.0
